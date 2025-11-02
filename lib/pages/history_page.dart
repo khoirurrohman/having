@@ -24,6 +24,7 @@ class HistoryPage extends StatelessWidget {
           final item = moodList[index];
           return Card(
             margin: EdgeInsets.all(12),
+
             child: ListTile(
               leading: Text(item["mood"]!, style: TextStyle(fontSize: 26)),
               title: Text(
